@@ -2,13 +2,20 @@
 import {useEffect,useState} from "react";
 import {Castle,BookOpen,LockKeyhole,Sparkles,Trophy,Star,ShieldCheck,Crown} from "lucide-react";
 import chapters from "@/lib/content.json";
-import bank from "@/lib/exam.json";
+import bankData from "@/lib/exam.json";
+type ExamBank = {
+  mcq: [string, string[], number][];
+  fill: [string, string][];
+  essay: [string, string][];
+};
+type ExamOrder = { m: number[]; f: number[]; e: number[] };
+const bank = bankData as unknown as ExamBank;
 const shuffle=(a:number[])=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
 const norm=(s:string)=>s.toLowerCase().trim().replace(/[.,!?]/g,"").replace(/\s+/g," ");
 const all=chapters.flatMap((c:any,ci:number)=>c.missions.map((m:any,mi:number)=>({ci,mi,title:m[0],sub:m[1],qs:m[2].map((q:string,i:number)=>[q,m[3][i]])})));
 export default function Home(){
  const [done,Sdone]=useState<string[]>([]),[xp,Sxp]=useState(0),[name,Sname]=useState(""),[mission,Sm]=useState<any>(null),[order,So]=useState<number[]>([]),[pos,Sp]=useState(0),[typed,St]=useState<string[]>([]);
- const [exam,Se]=useState(false),[examOrder,Seo]=useState<any>(null),[answers,Sa]=useState<Record<string,string>>({}),[seconds,Ssec]=useState(5400),[submitted,Ssub]=useState(false);
+ const [exam,Se]=useState(false),[examOrder,Seo]=useState<ExamOrder|null>(null),[answers,Sa]=useState<Record<string,string>>({}),[seconds,Ssec]=useState(5400),[submitted,Ssub]=useState(false);
  useEffect(()=>{try{Sdone(JSON.parse(localStorage.getItem("eq_done")||"[]"));Sxp(Number(localStorage.getItem("eq_xp")||0));Sname(localStorage.getItem("eq_name")||"")}catch{}},[]);
  useEffect(()=>{localStorage.setItem("eq_done",JSON.stringify(done));localStorage.setItem("eq_xp",String(xp));localStorage.setItem("eq_name",name)},[done,xp,name]);
  useEffect(()=>{if(!exam||submitted)return;const t=setInterval(()=>Ssec(v=>{if(v<=1){clearInterval(t);Ssub(true);return 0}return v-1}),1000);return()=>clearInterval(t)},[exam,submitted]);
