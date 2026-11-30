@@ -1,0 +1,318 @@
+{
+  "mcq": [
+    [
+      "Rambut ikal dan mata bulat adalah ciri ...",
+      [
+        "fisik",
+        "nonfisik",
+        "watak",
+        "hobi"
+      ],
+      0
+    ],
+    [
+      "Sifat teliti dan periang termasuk ciri ...",
+      [
+        "fisik",
+        "nonfisik",
+        "tinggi badan",
+        "warna kulit"
+      ],
+      1
+    ],
+    [
+      "Sinonim kata teliti adalah ...",
+      [
+        "ceroboh",
+        "cermat",
+        "lambat",
+        "malas"
+      ],
+      1
+    ],
+    [
+      "Antonim dermawan adalah ...",
+      [
+        "pemurah",
+        "penolong",
+        "kikir",
+        "ramah"
+      ],
+      2
+    ],
+    [
+      "Rujukan untuk mencari arti kata adalah ...",
+      [
+        "atlas",
+        "KBBI",
+        "novel",
+        "majalah"
+      ],
+      1
+    ],
+    [
+      "Puisi dengan huruf awal baris membentuk nama disebut ...",
+      [
+        "pantun",
+        "akrostik",
+        "syair",
+        "dongeng"
+      ],
+      1
+    ],
+    [
+      "Teks rangkaian peristiwa disebut ...",
+      [
+        "narasi",
+        "petunjuk",
+        "iklan",
+        "laporan"
+      ],
+      0
+    ],
+    [
+      "Pelaku dalam cerita disebut ...",
+      [
+        "latar",
+        "tokoh",
+        "amanat",
+        "judul"
+      ],
+      1
+    ],
+    [
+      "Bagian luar yang melindungi buku disebut ...",
+      [
+        "daftar isi",
+        "sampul",
+        "glosarium",
+        "indeks"
+      ],
+      1
+    ],
+    [
+      "Daftar isi membantu menemukan ...",
+      [
+        "harga",
+        "bab dan halaman",
+        "toko",
+        "ukuran"
+      ],
+      1
+    ],
+    [
+      "Pembuat gambar buku disebut ...",
+      [
+        "korektor",
+        "ilustrator",
+        "penulis",
+        "distributor"
+      ],
+      1
+    ],
+    [
+      "Pemeriksa ejaan dan tanda baca disebut ...",
+      [
+        "korektor",
+        "ilustrator",
+        "fotografer",
+        "pembaca"
+      ],
+      0
+    ],
+    [
+      "Ungkapan bintang kelas merupakan majas ...",
+      [
+        "metafora",
+        "personifikasi",
+        "hiperbola",
+        "litotes"
+      ],
+      0
+    ],
+    [
+      "Kata tanya untuk alasan adalah ...",
+      [
+        "siapa",
+        "kapan",
+        "mengapa",
+        "di mana"
+      ],
+      2
+    ],
+    [
+      "Di mana digunakan untuk menanyakan ...",
+      [
+        "orang",
+        "tempat",
+        "waktu",
+        "alasan"
+      ],
+      1
+    ],
+    [
+      "Pengirim naskah cerita ke penerbit adalah ...",
+      [
+        "penulis",
+        "ilustrator",
+        "korektor",
+        "penjilid"
+      ],
+      0
+    ],
+    [
+      "Membaca buku dapat menambah ...",
+      [
+        "wawasan",
+        "kebisingan",
+        "kemacetan",
+        "kantuk"
+      ],
+      0
+    ],
+    [
+      "Kegiatan menyenangkan di waktu luang disebut ...",
+      [
+        "tugas",
+        "hobi",
+        "ujian",
+        "hukuman"
+      ],
+      1
+    ],
+    [
+      "Hobi positif dapat mengurangi ...",
+      [
+        "stres",
+        "kreativitas",
+        "keterampilan",
+        "pertemanan"
+      ],
+      0
+    ],
+    [
+      "Kata dasar tulis + me- menjadi ...",
+      [
+        "melulis",
+        "menulis",
+        "mengtulis",
+        "metulis"
+      ],
+      1
+    ],
+    [
+      "Kata dasar sapu + me- menjadi ...",
+      [
+        "mesapu",
+        "menyapu",
+        "mengsapu",
+        "memsapu"
+      ],
+      1
+    ],
+    [
+      "Kata dasar mengaduk adalah ...",
+      [
+        "gaduk",
+        "aduk",
+        "mengadu",
+        "adu"
+      ],
+      1
+    ],
+    [
+      "Informasi ringkas dengan teks dan gambar disebut ...",
+      [
+        "dialog",
+        "infografik",
+        "kamus",
+        "narasi"
+      ],
+      1
+    ],
+    [
+      "Presentasi hobi sebaiknya memakai bahasa ...",
+      [
+        "jelas dan santun",
+        "kasar",
+        "membingungkan",
+        "terlalu cepat"
+      ],
+      0
+    ],
+    [
+      "Peristiwa cerita sebaiknya disusun ...",
+      [
+        "acak",
+        "runtut",
+        "terbalik",
+        "terpisah"
+      ],
+      1
+    ]
+  ],
+  "fill": [
+    [
+      "Persamaan makna disebut ....",
+      "sinonim"
+    ],
+    [
+      "Pertentangan makna disebut ....",
+      "antonim"
+    ],
+    [
+      "Kamus resmi bahasa Indonesia disebut ....",
+      "kbbi"
+    ],
+    [
+      "Puisi dengan huruf awal baris membentuk kata disebut ....",
+      "akrostik"
+    ],
+    [
+      "Bagian buku yang memuat bab dan halaman disebut ....",
+      "daftar isi"
+    ],
+    [
+      "Perancang tata letak halaman buku disebut ....",
+      "desainer"
+    ],
+    [
+      "Ungkapan bintang kelas menggunakan majas ....",
+      "metafora"
+    ],
+    [
+      "Kata tanya untuk menanyakan sebab adalah ....",
+      "mengapa"
+    ],
+    [
+      "Awalan me- pada kata kirim menjadi ....",
+      "mengirim"
+    ],
+    [
+      "Informasi visual dengan teks dan gambar disebut ....",
+      "infografik"
+    ]
+  ],
+  "essay": [
+    [
+      "Sebutkan dua contoh ciri fisik dan dua ciri nonfisik.",
+      "Fisik: rambut keriting, mata bulat. Nonfisik: teliti, periang."
+    ],
+    [
+      "Jelaskan perbedaan sinonim dan antonim serta contohnya.",
+      "Sinonim adalah persamaan makna; antonim adalah pertentangan makna."
+    ],
+    [
+      "Urutkan proses pembuatan buku dari naskah hingga dicetak.",
+      "Penulis mengirim naskah, editor menyunting, ilustrator membuat gambar, desainer menata halaman, korektor memeriksa bahasa, lalu buku dicetak."
+    ],
+    [
+      "Jelaskan arti kiasan berkepala dingin.",
+      "Bersikap tenang dan tidak mudah terpancing emosi."
+    ],
+    [
+      "Sebutkan tiga manfaat hobi positif.",
+      "Mengurangi stres, melatih kreativitas, meningkatkan keterampilan, atau menambah teman."
+    ]
+  ]
+}
